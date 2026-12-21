@@ -11,16 +11,21 @@
 <!-- ===== WakaTime Stats ===== -->
 <!-- Auto-filled by .github/workflows/wakatime.yml via update_waka.py -->
 <!--START_SECTION:waka-->
-📊 **Weekly Coding Stats**（2026-12-12 ~ 2026-12-19）  
+📊 **Weekly Coding Stats**（2026-12-13 ~ 2026-12-20）  
 
 <img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-activity.svg" width="600" alt="Daily Coding Activity"/>  
 
 ⏱️ **Total:** 0 secs  
 📅 **Daily Average:** 0 secs  
-⭐ **Best Day:** N/A  
+⭐ **Best Day:** Sun Dec 20 — 30 secs  
 
-🤖 **AI Details:** 0 lines added / 0 deleted  ·  Tokens: 0 in / 0 out  ·  Sessions: 0  ·  Est. cost: $0.00  
+<table><tr><td></td><td><img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-ring-editors.svg" width="280" alt="💻 Editors"/></td></tr></table>
 
+<table><tr><td><img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-ring-os.svg" width="280" alt="🖥️ Operating Systems"/></td><td><img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-ring-categories.svg" width="280" alt="📂 Categories"/></td></tr></table>
+
+🤖 **AI Details:** 0 lines added / 0 deleted  ·  Tokens: 30.6K in / 654 out  ·  Sessions: 2  ·  Est. cost: $0.00  
+
+<img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-langs.svg" width="600" alt="📝 Languages"/>
 <!--END_SECTION:waka-->
 
 <!-- ===== Year Progress ===== -->
