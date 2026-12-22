@@ -44,6 +44,7 @@
 <rect x="445.0" y="8.0" width="68" height="160.0" class="b5"><title>12-21: 2.2h</title></rect>
 <text x="479.0" y="5.0" class="val">2.2h</text>
 <text x="479.0" y="190" class="lab">12-21</text>
-<rect x="523.0" y="168.0" width="68" height="0.0" class="b6"><title>12-22: 0.0h</title></rect>
+<rect x="523.0" y="60.3" width="68" height="107.7" class="b6"><title>12-22: 1.5h</title></rect>
+<text x="557.0" y="57.3" class="val">1.5h</text>
 <text x="557.0" y="190" class="lab">12-22</text>
 </svg>
