@@ -11,19 +11,19 @@
 <!-- ===== WakaTime Stats ===== -->
 <!-- Auto-filled by .github/workflows/wakatime.yml via update_waka.py -->
 <!--START_SECTION:waka-->
-📊 **Weekly Coding Stats**（2026-12-23 ~ 2026-12-30）  
+📊 **Weekly Coding Stats**（2026-12-24 ~ 2026-12-31）  
 
 <img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-activity.svg" width="600" alt="Daily Coding Activity"/>  
 
-⏱️ **Total:** 9 hrs 7 mins  
-📅 **Daily Average:** 1 hr 18 mins  
+⏱️ **Total:** 6 hrs 46 mins  
+📅 **Daily Average:** 58 mins  
 ⭐ **Best Day:** Sat Dec 26 — 4 hrs 15 mins  
 
 <table><tr><td><img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-ring-ai.svg" width="280" alt="🤖 AI vs Manual Coding"/></td><td><img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-ring-editors.svg" width="280" alt="💻 Editors"/></td></tr></table>
 
 <table><tr><td><img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-ring-os.svg" width="280" alt="🖥️ Operating Systems"/></td><td><img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-ring-categories.svg" width="280" alt="📂 Categories"/></td></tr></table>
 
-🤖 **AI Details:** 0 lines added / 0 deleted  ·  Tokens: 10.4M in / 1.2M out  ·  Sessions: 23  ·  Est. cost: $0.00  
+🤖 **AI Details:** 0 lines added / 0 deleted  ·  Tokens: 9.8M in / 1.1M out  ·  Sessions: 25  ·  Est. cost: $0.00  
 
 <img src="https://raw.githubusercontent.com/di-hhh/di-hhh/main/dist/waka-langs.svg" width="600" alt="📝 Languages"/>
 <!--END_SECTION:waka-->
