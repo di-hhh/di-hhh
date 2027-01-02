@@ -48,6 +48,7 @@
 <rect x="445.0" y="138.6" width="68" height="29.4" class="b5"><title>01-01: 0.6h</title></rect>
 <text x="479.0" y="135.6" class="val">38m</text>
 <text x="479.0" y="190" class="lab">01-01</text>
-<rect x="523.0" y="168.0" width="68" height="0.0" class="b6"><title>01-02: 0.0h</title></rect>
+<rect x="523.0" y="164.4" width="68" height="3.6" class="b6"><title>01-02: 0.1h</title></rect>
+<text x="557.0" y="161.4" class="val">4m</text>
 <text x="557.0" y="190" class="lab">01-02</text>
 </svg>
